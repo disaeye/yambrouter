@@ -1,0 +1,95 @@
+# ---------- 编译产物 / Binaries ----------
+/bin/
+/dist/
+*.exe
+*.exe~
+*.test
+*.out
+*.dll
+*.so
+*.dylib
+yambrouter
+
+# ---------- 前端构建产物 (由 embed.FS 内嵌，构建时生成) ----------
+web/dist/
+web/dist-ssr/
+web/node_modules/
+web/.vite/
+
+# ---------- 运行时数据 (SQLite 含渠道 API Key，切勿提交) ----------
+/data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ---------- 密钥与环境配置 ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.crt
+
+# ---------- 渠道插件清单 ----------
+# 本地部署配置，可能包含内网地址与鉴权方式；模板与说明见 plugins/README.md
+plugins/*.json
+
+# ---------- 日志 ----------
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+bun-debug.log*
+lerna-debug.log*
+
+# ---------- 依赖 (本项目用 go modules + bun，无需 vendor) ----------
+vendor/
+
+# ---------- 测试与覆盖率 ----------
+coverage/
+*.cover
+*.coverprofile
+coverage.out
+coverage.html
+
+# ---------- 编辑器 / IDE ----------
+.idea/
+.vscode/
+!.vscode/extensions.json
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ---------- 操作系统 ----------
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+
+# ---------- 本地临时文件 ----------
+*.local
+*.tmp
+*.bak
+*.orig
+*.rej
+
+# 本地验证用脚本与运行日志
+/.runtest/
+
+# 设计稿生成中间产物（Stitch 页面与提示词）
+/.scratch/
+
+# 本机部署配置（含管理员令牌摘要），不入库
+config.json
+
+# 本地 Agent 任务日志与快照
+/.pi/

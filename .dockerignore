@@ -1,0 +1,22 @@
+# Build artifacts and local state never belong in the image.
+bin/
+data/
+web/node_modules/
+web/dist/
+*.db
+*.db-shm
+*.db-wal
+.git/
+
+# Local deployment configuration. Channel manifests and price overrides are
+# per-deployment and may name internal hosts or credentials, so a developer's
+# local copies must not be baked into a shared image. The image creates
+# /data/plugins at runtime instead, and the console writes there.
+plugins/*.json
+price-table.json
+*.local.json
+
+# Local env files and logs.
+.env
+.env.*
+*.log
