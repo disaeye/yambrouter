@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root,
+[data-theme="light"] {
+  --canvas: #f5f6f8;
+  --surface: #ffffff;
+  --surface-2: #f0f2f5;
+  --surface-3: #e6eaf0;
+  --line: #dde2e8;
+  --line-2: #b8c2ce;
+  --ink: #17202a;
+  --ink-2: #52606d;
+  --ink-3: #5a6673;
+  --brand: #175cd3;
+  --on-brand: #ffffff;
+  --brand-soft: #e8f0ff;
+  --info: #026aa2;
+  --ok: #067647;
+  --warn: #9a3412;
+  --danger: #b42318;
+  --violet: #6941c6;
+  --overlay: rgb(16 24 40 / 42%);
+  --shadow-overlay: 0 16px 48px -12px rgb(16 24 40 / 22%);
+  --shadow-menu: 0 8px 24px -6px rgb(16 24 40 / 18%);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --canvas: #0e1217;
+  --surface: #151a21;
+  --surface-2: #1c232c;
+  --surface-3: #25303b;
+  --line: #2b3541;
+  --line-2: #405063;
+  --ink: #e7ecf2;
+  --ink-2: #a8b3c1;
+  --ink-3: #9aa6b4;
+  --brand: #8da8ff;
+  --on-brand: #0e1217;
+  --brand-soft: #23304d;
+  --info: #7dd3f5;
+  --ok: #62d6a5;
+  --warn: #f2b866;
+  --danger: #ff8d86;
+  --violet: #c4a7ff;
+  --overlay: rgb(2 6 12 / 62%);
+  --shadow-overlay: 0 18px 56px -16px rgb(0 0 0 / 65%);
+  --shadow-menu: 0 10px 28px -8px rgb(0 0 0 / 55%);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-line: var(--line);
+  --color-line-2: var(--line-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-brand: var(--brand);
+  --color-on-brand: var(--on-brand);
+  --color-brand-soft: var(--brand-soft);
+  --color-info: var(--info);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-danger: var(--danger);
+  --color-violet: var(--violet);
+  --color-overlay: var(--overlay);
+
+  --font-sans: "Inter", "Noto Sans SC", "PingFang SC", "Microsoft YaHei",
+    sans-serif;
+  --font-display: "Inter", "Noto Sans SC", "PingFang SC", "Microsoft YaHei",
+    sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-control: 6px;
+  --radius-panel: 8px;
+  --radius-overlay: 10px;
+}
+
+@theme {
+  --text-page-title: 24px;
+  --text-page-title--line-height: 32px;
+  --text-section: 16px;
+  --text-section--line-height: 24px;
+  --text-body: 14px;
+  --text-body--line-height: 22px;
+  --text-small: 12px;
+  --text-small--line-height: 18px;
+  --text-metric: 28px;
+  --text-metric--line-height: 36px;
+}
